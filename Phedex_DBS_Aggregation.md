@@ -1,1 +1,1 @@
-![Alt text](images/T0_plot.pdf)
+[[images/T0_plot.pdf]]
