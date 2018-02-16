@@ -32,7 +32,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 563 | 489.6 |
 ### Plot
 [[images/phedex_plots/T3_plot.jpg]]
-##### Spark job run time: 751 s
+#### Spark job run time: 374 s
 ## DBS data. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -43,18 +43,18 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 57734 | 43795.1 |
 ### Plot
 [[images/dbs_plots/dbs_plot.jpg]]
-##### Spark job run time: 2979 s
+#### Spark job run time: 451 s
 ## Sizes of all datastreams
 | Stream | Size |
 | ------- | ------ |
-| AAA (JSON) user logs accessing XrootD servers | 10.5 TB |
+| AAA (JSON) user logs accessing XrootD servers | 10.4 TB |
 | HTCondor (JSON) CMS Jobs logs | 9.1 TB |
 | EOS (JSON) user logs accesses CERN EOS | 4.7 TB |
 | FTS (JSON) CMS FTS logs | 3.7 TB |
 | PhEDEx (CSV) CMS data location DB snapshot | 2.8 TB |
 | WMArchive (Avro) CMS Workflows archive | 1.1 TB |
-| CMSSW (Avro) CMSSW jobs | 442.6 GB |
+| CMSSW (Avro) CMSSW jobs | 443.3 GB |
 | DBS (CSV) CMS Data Bookkeeping snapshot | 282.8 GB |
-| JobMonitoring (Avro) CMS Dashboard DB snapshot | 143.7 GB |
-| ASO (CSV) CMS ASO accesses | 87.4 GB |
+| JobMonitoring (Avro) CMS Dashboard DB snapshot | 143.9 GB |
+| ASO (CSV) CMS ASO accesses | 88.1 GB |
 | **Total** | **32.7 TB** |
