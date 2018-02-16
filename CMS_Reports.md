@@ -32,7 +32,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 563 | 489.6 |
 ### Plot
 [[images/phedex_plots/T3_plot.jpg]]
-#### Spark job run time: 374 s
+#### Spark job run time: 5 minutes, 0 second
 ## DBS data. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -43,7 +43,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 57734 | 43795.1 |
 ### Plot
 [[images/dbs_plots/dbs_plot.jpg]]
-#### Spark job run time: 451 s
+#### Spark job run time: 11 minutes, 6 seconds
 ## Sizes of all datastreams
 | Stream | Size |
 | ------- | ------ |
