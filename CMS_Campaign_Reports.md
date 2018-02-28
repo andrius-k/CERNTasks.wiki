@@ -39,32 +39,33 @@ Each pie chart visualises the size of campaign data in each data site that campa
 ### Showing TOP 10 most significant sites by campaign count
 | Site | Campaign Count |
 | ------- | ------ |
-| T1_US_FNAL | 191275 |
-| T0_CH_CERN | 150771 |
-| T1_IT_CNAF | 60839 |
-| T2_CH_CERN | 50492 |
-| T1_DE_KIT | 43508 |
-| T1_UK_RAL | 41499 |
-| T1_ES_PIC | 31346 |
-| T1_FR_CCIN2P3 | 27628 |
-| T1_RU_JINR | 26094 |
-| T2_US_Nebraska | 9795 |
+| T0_CH_CERN | 14042 |
+| T1_US_FNAL | 12162 |
+| T2_CH_CERN | 2367 |
+| T1_DE_KIT | 1488 |
+| T1_IT_CNAF | 1334 |
+| T1_UK_RAL | 947 |
+| T1_ES_PIC | 937 |
+| T1_FR_CCIN2P3 | 931 |
+| T1_RU_JINR | 923 |
+| T2_DE_DESY | 532 |
 #### Total number of sites 110
 ### Plot
 [[images/campaign_plots/site_count_plot.jpg]]
 ## Campaign sizes in data tiers
 ### Showing TOP 10 most significant campaign - tier pairs
-| Campaign | Tier | Size (PB) |
-| ------- | ------ | ------ |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 12.1 |
-| Run2016B-v2 | RAW | 11.8 |
-| PARun2016C-v1 | RAW | 10.0 |
-| Run2016H-v1 | RAW | 8.8 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | AODSIM | 8.6 |
-| Run2016G-v1 | RAW | 8.5 |
-| HIRun2015-v1 | RAW | 7.8 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | GEN-SIM | 7.6 |
-| Run2016E-v2 | RAW | 5.0 |
-| Run2012D-v1 | RAW | 4.9 |
+| Campaign | Tier | DBS Size (PB) | PhEDEx Size (PB) | Ratio |
+| ------- | ------ | ------ | ------ | ------ |
+| RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 3.9 | 8.2 | 2.085372 |
+| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | GEN-SIM | 2.4 | 5.2 | 2.166437 |
+| Run2016B-v2 | RAW | 2.0 | 9.8 | 4.810619 |
+| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | AODSIM | 2.0 | 6.6 | 3.268548 |
+| PARun2016C-v1 | RAW | 2.0 | 8.0 | 4.008790 |
+| Run2016H-v1 | RAW | 1.6 | 7.1 | 4.425409 |
+| Run2016G-v1 | RAW | 1.5 | 7.0 | 4.625356 |
+| HIRun2015-v1 | RAW | 1.5 | 6.4 | 4.260722 |
+| RunIISummer15GS-MCRUN2_71_V1_ext1-v1 | GEN-SIM | 1.2 | 2.9 | 2.486519 |
+| Run2016B-PromptReco-v2 | RECO | 1.2 | 1.0 | 0.842162 |
 #### Total number of campaign - tier pairs 39483
-#### Total sum of sizes 371 PB
+#### Total DBS sum of sizes 97 PB
+#### Total PhEDEx sum of sizes 274 PB
