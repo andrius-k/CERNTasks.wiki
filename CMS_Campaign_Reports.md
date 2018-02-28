@@ -66,6 +66,16 @@ Each pie chart visualises the size of campaign data in each data site that campa
 | HIRun2015-v1 | RAW | 1.5 | 6.4 | 4.260722 |
 | RunIISummer15GS-MCRUN2_71_V1_ext1-v1 | GEN-SIM | 1.2 | 2.9 | 2.486519 |
 | Run2016B-PromptReco-v2 | RECO | 1.2 | 1.0 | 0.842162 |
+| Summer12_DR53X-PU_S10_START53_V7A-v1 | AODSIM | 1.1 | 3.0 | 2.714263 |
+| HIRun2010-v1 | RAW | 1.1 | 2.4 | 2.181310 |
+| Run2016H-PromptReco-v2 | RECO | 1.0 | 1.2 | 1.202870 |
+| Run2012D-v1 | RAW | 1.0 | 3.9 | 4.050552 |
+| RunIISummer15GS-MCRUN2_71_V1_ext2-v1 | GEN-SIM | 0.9 | 2.0 | 2.076102 |
+| RunIIFall15DR76-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1 | AODSIM | 0.9 | 2.8 | 3.048760 |
+| Run2016E-v2 | RAW | 0.9 | 4.1 | 4.519743 |
+| Run2016D-v2 | RAW | 0.8 | 3.7 | 4.349888 |
+| PARun2016C-PromptReco-v1 | AOD | 0.8 | 3.4 | 4.117642 |
+| RunIISummer15GS-MCRUN2_71_V1_ext1-v2 | GEN-SIM | 0.8 | 1.8 | 2.205907 |
 #### Total number of campaign - tier pairs 39483
 #### Total DBS sum of sizes 97 PB
 #### Total PhEDEx sum of sizes 274 PB
