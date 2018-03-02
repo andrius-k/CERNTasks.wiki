@@ -39,7 +39,7 @@ Each pie chart visualises the size of campaign data in each data site that campa
 ## Sites
 ### Showing TOP 10 most significant sites by campaign count
 | Site | Campaign Count |
-| ------- | ------ | ------ | ------ |
+| ------- | ------ |
 | T0_CH_CERN | 14042 |
 | T1_US_FNAL | 12162 |
 | T2_CH_CERN | 2367 |
