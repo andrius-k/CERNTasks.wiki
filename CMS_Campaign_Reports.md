@@ -34,7 +34,7 @@ Each pie chart visualises the size of campaign data in each data site that campa
 Each pie chart visualises the size of campaign data in each data site that campaign is present.
 ![6 most significant PhEDEx campaigns](images/campaign_plots/phedex_size_campaigns_plot.jpg)
 ## Campaign sizes in data tiers
-### Showing TOP 10 most significant campaign - tier pairs
+### Showing TOP 20 most significant campaign - tier pairs
 | Campaign | Tier | DBS Size (PB) | PhEDEx Size (PB) | Ratio |
 | ------- | ------ | ------ | ------ | ------ |
 | RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 3.9 | 8.2 | 2.09 |
