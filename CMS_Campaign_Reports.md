@@ -4,32 +4,32 @@ Results of gathering PhEDEx and DBS information aggregated by campaign
 ### Showing TOP 10 most significant campaigns by DBS size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | 9.1 - 8.1 | 15.0 - 13.3 | 0.61 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.5 - 4.9 | 10.3 - 9.1 | 0.54 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
-| Summer12-START53_V7C-v1 | 0.2 - 0.2 | 9.6 - 8.5 | 0.03 | T2_DE_DESY | T1_IT_CNAF_MSS | 0.04 - 0.03 | 0.03 - 0.03 | 29 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.7 - 6.0 | 8.3 - 7.4 | 0.81 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
-| Run2016B-PromptReco-v2 | 2.5 - 2.2 | 8.0 - 7.1 | 0.31 | T1_US_FNAL_Disk | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.2 - 0.2 | 57 |
-| PARun2016C-v1 | 8.0 - 7.1 | 7.7 - 6.8 | 1.04 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
-| Summer12_DR53X-PU_S10_START53_V7A-v1 | 3.0 - 2.7 | 7.3 - 6.5 | 0.41 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 0.4 - 0.3 | 0.4 - 0.3 | 66 |
-| Run2016B-v2 | 9.8 - 8.7 | 7.0 - 6.2 | 1.41 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
-| Run2012D-v1 | 3.9 - 3.5 | 6.5 - 5.8 | 0.61 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.0 - 0.9 | 1.0 - 0.9 | 30 |
-| Fall11-PU_S6_START42_V14B-v1 | 1.1 - 1.0 | 6.4 - 5.6 | 0.17 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 0.2 - 0.2 | 0.2 - 0.2 | 36 |
+| RunIISummer15GS-MCRUN2_71_V1-v1 | 8.2 - 7.2 | 3.9 - 3.5 | 2.09 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
+| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.3 - 4.7 | 2.4 - 2.2 | 2.16 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
+| Run2016B-v2 | 9.8 - 8.7 | 2.0 - 1.8 | 4.81 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
+| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.6 - 5.9 | 2.0 - 1.8 | 3.27 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
+| PARun2016C-v1 | 8.0 - 7.1 | 2.0 - 1.8 | 4.01 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
+| Run2016H-v1 | 7.1 - 6.3 | 1.6 - 1.4 | 4.43 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.6 - 1.4 | 34 |
+| Run2016G-v1 | 7.0 - 6.2 | 1.5 - 1.3 | 4.63 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 35 |
+| Run2016B-PromptReco-v2 | 2.5 - 2.2 | 1.5 - 1.3 | 1.65 | T1_US_FNAL_Disk | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.2 - 0.2 | 57 |
+| HIRun2015-v1 | 6.4 - 5.6 | 1.5 - 1.3 | 4.26 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 14 |
+| Run2016H-PromptReco-v2 | 2.9 - 2.6 | 1.3 - 1.2 | 2.22 | T1_FR_CCIN2P3_Disk | T1_DE_KIT_Disk | 0.5 - 0.4 | 0.4 - 0.4 | 54 |
 ### Plot of 6 most significant DBS campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant DBS campaigns](images/campaign_plots/dbs_size_campaigns_plot.jpg)
 ### Showing TOP 10 most significant campaigns by PhEDEx size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| Run2016B-v2 | 9.8 - 8.7 | 7.0 - 6.2 | 1.41 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | 9.1 - 8.1 | 15.0 - 13.3 | 0.61 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
-| PARun2016C-v1 | 8.0 - 7.1 | 7.7 - 6.8 | 1.04 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
-| Run2016H-v1 | 7.1 - 6.3 | 5.5 - 4.9 | 1.30 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.6 - 1.4 | 34 |
-| Run2016G-v1 | 7.0 - 6.2 | 5.3 - 4.7 | 1.34 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 35 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.7 - 6.0 | 8.3 - 7.4 | 0.81 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
-| HIRun2015-v1 | 6.4 - 5.6 | 5.9 - 5.2 | 1.08 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 14 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.5 - 4.9 | 10.3 - 9.1 | 0.54 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
-| Run2016E-v2 | 4.1 - 3.6 | 3.2 - 2.9 | 1.26 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 0.9 - 0.8 | 0.9 - 0.8 | 27 |
-| Run2012D-v1 | 3.9 - 3.5 | 6.5 - 5.8 | 0.61 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.0 - 0.9 | 1.0 - 0.9 | 30 |
+| Run2016B-v2 | 9.8 - 8.7 | 2.0 - 1.8 | 4.81 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
+| RunIISummer15GS-MCRUN2_71_V1-v1 | 8.2 - 7.2 | 3.9 - 3.5 | 2.09 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
+| PARun2016C-v1 | 8.0 - 7.1 | 2.0 - 1.8 | 4.01 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
+| Run2016H-v1 | 7.1 - 6.3 | 1.6 - 1.4 | 4.43 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.6 - 1.4 | 34 |
+| Run2016G-v1 | 7.0 - 6.2 | 1.5 - 1.3 | 4.63 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 35 |
+| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.6 - 5.9 | 2.0 - 1.8 | 3.27 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
+| HIRun2015-v1 | 6.4 - 5.6 | 1.5 - 1.3 | 4.26 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 14 |
+| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.3 - 4.7 | 2.4 - 2.2 | 2.16 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
+| Run2016E-v2 | 4.1 - 3.6 | 0.9 - 0.8 | 4.52 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 0.9 - 0.8 | 0.9 - 0.8 | 27 |
+| Run2012D-v1 | 3.9 - 3.5 | 1.0 - 0.9 | 4.05 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.0 - 0.9 | 1.0 - 0.9 | 30 |
 ### Plot of 6 most significant PhEDEx campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant PhEDEx campaigns](images/campaign_plots/phedex_size_campaigns_plot.jpg)
@@ -47,29 +47,29 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 | T1_DE_KIT_Buffer | 1395 |
 | T1_DE_KIT_MSS | 1392 |
 | T1_IT_CNAF_Buffer | 1310 |
-#### Spark job execution time for data above: 1 hour, 34 minutes, 29 seconds
+#### Spark job execution time for data above: 9 minutes, 27 seconds
 ## Campaign sizes in data tiers
 ### Showing TOP 20 most significant campaign - tier pairs
-| Campaign | Tier | DBS Size (PB - PiB) | PhEDEx Size (PB - PiB) | Size on Disk (PB - PiB) | Ratio |
+| Campaign | Tier | DBS Size (PB - PiB) | PhEDEx Size (PB - PiB) | Ratio | Size on Disk (PB - PiB) |
 | ------- | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 3.9 - 3.5 | 8.2 - 7.2 | 0.4 - 0.4 | 2.09 |
-| Run2016B-v2 | RAW | 2.0 - 1.8 | 9.8 - 8.7 | 1.6 - 1.5 | 4.81 |
-| PARun2016C-v1 | RAW | 2.0 - 1.8 | 8.0 - 7.1 | 0.03 - 0.03 | 4.01 |
-| Run2016H-v1 | RAW | 1.6 - 1.4 | 7.1 - 6.3 | 1.0 - 0.9 | 4.43 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | AODSIM | 2.0 - 1.8 | 6.6 - 5.9 | 2.9 - 2.6 | 3.27 |
-| Run2016G-v1 | RAW | 1.5 - 1.3 | 7.0 - 6.2 | 1.2 - 1.0 | 4.63 |
-| HIRun2015-v1 | RAW | 1.5 - 1.3 | 6.4 - 5.6 | 0.4 - 0.4 | 4.26 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | GEN-SIM | 2.4 - 2.1 | 5.2 - 4.6 | 0.7 - 0.6 | 2.17 |
-| Run2016E-v2 | RAW | 0.9 - 0.8 | 4.1 - 3.6 | 0.6 - 0.5 | 4.52 |
-| Run2012D-v1 | RAW | 1.0 - 0.9 | 3.9 - 3.5 | 0.1 - 0.1 | 4.05 |
-| Run2016D-v2 | RAW | 0.8 - 0.8 | 3.7 - 3.3 | 0.4 - 0.3 | 4.35 |
-| PARun2016C-PromptReco-v1 | AOD | 0.8 - 0.7 | 3.4 - 3.0 | 1.7 - 1.5 | 4.12 |
-| Summer12_DR53X-PU_S10_START53_V7A-v1 | AODSIM | 1.1 - 1.0 | 3.0 - 2.6 | 0.8 - 0.7 | 2.71 |
-| RunIISummer15GS-MCRUN2_71_V1_ext1-v1 | GEN-SIM | 1.2 - 1.0 | 2.9 - 2.6 | 0.7 - 0.6 | 2.49 |
-| Run2015D-v1 | RAW | 0.8 - 0.7 | 3.2 - 2.9 | 0.5 - 0.4 | 4.27 |
-| RunIIFall15DR76-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1 | AODSIM | 0.9 - 0.8 | 2.8 - 2.5 | 1.0 - 0.9 | 3.05 |
-| Run2012C-v1 | RAW | 0.7 - 0.6 | 2.8 - 2.5 | 0.1 - 0.1 | 3.97 |
-| HIRun2010-v1 | RAW | 1.1 - 1.0 | 2.4 - 2.1 | 0.007 - 0.006 | 2.18 |
-| Run2016C-v2 | RAW | 0.6 - 0.5 | 2.8 - 2.5 | 0.3 - 0.3 | 4.56 |
-| RunIISummer15GS-MCRUN2_71_V1-v2 | GEN-SIM | 0.6 - 0.6 | 2.7 - 2.4 | 1.4 - 1.3 | 4.20 |
-#### Spark job execution time for data above: 4 minutes, 52 seconds
+| RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 3.9 - 3.5 | 8.2 - 7.2 | 2.09 | 0.4 - 0.4 |
+| Run2016B-v2 | RAW | 2.0 - 1.8 | 9.8 - 8.7 | 4.81 | 1.6 - 1.5 |
+| PARun2016C-v1 | RAW | 2.0 - 1.8 | 8.0 - 7.1 | 4.01 | 0.03 - 0.03 |
+| Run2016H-v1 | RAW | 1.6 - 1.4 | 7.1 - 6.3 | 4.43 | 1.0 - 0.9 |
+| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | AODSIM | 2.0 - 1.8 | 6.6 - 5.9 | 3.27 | 2.9 - 2.6 |
+| Run2016G-v1 | RAW | 1.5 - 1.3 | 7.0 - 6.2 | 4.63 | 1.2 - 1.0 |
+| HIRun2015-v1 | RAW | 1.5 - 1.3 | 6.4 - 5.6 | 4.26 | 0.4 - 0.4 |
+| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | GEN-SIM | 2.4 - 2.1 | 5.2 - 4.6 | 2.17 | 0.7 - 0.6 |
+| Run2016E-v2 | RAW | 0.9 - 0.8 | 4.1 - 3.6 | 4.52 | 0.6 - 0.5 |
+| Run2012D-v1 | RAW | 1.0 - 0.9 | 3.9 - 3.5 | 4.05 | 0.1 - 0.1 |
+| Run2016D-v2 | RAW | 0.8 - 0.8 | 3.7 - 3.3 | 4.35 | 0.4 - 0.3 |
+| PARun2016C-PromptReco-v1 | AOD | 0.8 - 0.7 | 3.4 - 3.0 | 4.12 | 1.7 - 1.5 |
+| Summer12_DR53X-PU_S10_START53_V7A-v1 | AODSIM | 1.1 - 1.0 | 3.0 - 2.6 | 2.71 | 0.8 - 0.7 |
+| RunIISummer15GS-MCRUN2_71_V1_ext1-v1 | GEN-SIM | 1.2 - 1.0 | 2.9 - 2.6 | 2.49 | 0.7 - 0.6 |
+| Run2015D-v1 | RAW | 0.8 - 0.7 | 3.2 - 2.9 | 4.27 | 0.5 - 0.4 |
+| RunIIFall15DR76-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1 | AODSIM | 0.9 - 0.8 | 2.8 - 2.5 | 3.05 | 1.0 - 0.9 |
+| Run2012C-v1 | RAW | 0.7 - 0.6 | 2.8 - 2.5 | 3.97 | 0.1 - 0.1 |
+| HIRun2010-v1 | RAW | 1.1 - 1.0 | 2.4 - 2.1 | 2.18 | 0.007 - 0.006 |
+| Run2016C-v2 | RAW | 0.6 - 0.5 | 2.8 - 2.5 | 4.56 | 0.3 - 0.3 |
+| RunIISummer15GS-MCRUN2_71_V1-v2 | GEN-SIM | 0.6 - 0.6 | 2.7 - 2.4 | 4.20 | 1.4 - 1.3 |
+#### Spark job execution time for data above: 4 minutes, 15 seconds
