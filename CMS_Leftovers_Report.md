@@ -3,6 +3,7 @@ Following two tables are snapshots of leftover datasets. All leftovers are datas
 If you want to get full datasets for specific date, please follow [these instructions](https://github.com/vkuznet/CMSSpark/README_Leftovers.md)
 ## All leftovers
 These are datasets that are present in PhEDEx but are either not in BDS or has DBS status that is not VALID.
+
 | Dataset | Sites | PhEDEx Size (PB - PiB) | Campaign |
 | ------- | ------ | ------ | ------ |
 | RunIISummer15GS-MCRUN2_71_V1-v1 | T1_DE_KIT_Buffer, T1_DE_KIT_MSS | 0.0002 - 0.0002 | RunIISummer15GS-MCRUN2_71_V1-v1 |
@@ -29,6 +30,7 @@ These are datasets that are present in PhEDEx but are either not in BDS or has D
 #### Total PhEDEx size: 10.9 PB
 ## Orphan leftovers
 Orphans are those datasets that are present in PhEDEx but are not present in DBS at all.
+
 | Dataset | Sites | PhEDEx Size (PB - PiB) | Campaign |
 | ------- | ------ | ------ | ------ |
 | Integ_Test-LogErrorMonitor-ReRecoSkim_HG1511b_Validation_TEST_Alan_v1-v1 | T2_CH_CERN | 1e-09 - 1e-09 | Integ_Test-LogErrorMonitor-ReRecoSkim_HG1511b_Validation_TEST_Alan_v1-v1 |
