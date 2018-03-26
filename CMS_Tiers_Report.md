@@ -10,7 +10,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | MINIAOD | 18176 | 243.4 |
 | GEN-SIM | 16335 | 2599.2 |
 ### Plot
-![5 most significant data-tiers](images/phedex_plots/T1_plot.jpg)
+![5 most significant data-tiers](images/phedex_plots/phedex_data_tiers_T1.jpg)
 ### Site T2. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -20,7 +20,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | MINIAOD | 39560 | 2968.5 |
 | ALCAPROMPT | 30736 | 8.4 |
 ### Plot
-![5 most significant data-tiers](images/phedex_plots/T2_plot.jpg)
+![5 most significant data-tiers](images/phedex_plots/phedex_data_tiers_T2.jpg)
 ### Site T3. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -30,8 +30,8 @@ Results of gathering information of all data tiers in every data site. The resul
 | AOD | 699 | 744.4 |
 | GEN-SIM | 563 | 489.6 |
 ### Plot
-![5 most significant data-tiers](images/phedex_plots/T3_plot.jpg)
-#### Spark job run time: 1 minute, 32 seconds
+![5 most significant data-tiers](images/phedex_plots/phedex_data_tiers_T3.jpg)
+#### Spark job execution time: 5 minutes, 36 seconds
 ## DBS data. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -41,19 +41,19 @@ Results of gathering information of all data tiers in every data site. The resul
 | DQMIO | 61262 | 34.6 |
 | GEN-SIM | 57734 | 43795.1 |
 ### Plot
-![5 most significant data-tiers](images/dbs_plots/dbs_plot.jpg)
-#### Spark job run time: 4 minutes, 23 seconds
+![5 most significant data-tiers](images/dbs_plots/dbs_data_tiers.jpg)
+#### Spark job execution time: 4 minutes, 8 seconds
 ## Sizes of all datastreams
 | Stream | Size |
 | ------- | ------ |
-| AAA (JSON) user logs accessing XrootD servers | 10.5 TB |
-| HTCondor (JSON) CMS Jobs logs | 9.7 TB |
-| EOS (JSON) user logs accesses CERN EOS | 4.7 TB |
-| FTS (JSON) CMS FTS logs | 3.7 TB |
-| PhEDEx (CSV) CMS data location DB snapshot | 2.9 TB |
-| WMArchive (Avro) CMS Workflows archive | 1.1 TB |
-| CMSSW (Avro) CMSSW jobs | 454.3 GB |
-| DBS (CSV) CMS Data Bookkeeping snapshot | 282.8 GB |
-| JobMonitoring (Avro) CMS Dashboard DB snapshot | 147.2 GB |
-| ASO (CSV) CMS ASO accesses | 97.9 GB |
-| **Total** | **33.6 TB** |
+| AAA (JSON) user logs accessing XrootD servers | 11.6 TB |
+| HTCondor (JSON) CMS Jobs logs | 11.6 TB |
+| EOS (JSON) user logs accesses CERN EOS | 5.2 TB |
+| FTS (JSON) CMS FTS logs | 4.1 TB |
+| PhEDEx (CSV) CMS data location DB snapshot | 3.2 TB |
+| WMArchive (Avro) CMS Workflows archive | 1.2 TB |
+| CMSSW (Avro) CMSSW jobs | 490.9 GB |
+| DBS (CSV) CMS Data Bookkeeping snapshot | 303.6 GB |
+| JobMonitoring (Avro) CMS Dashboard DB snapshot | 158.9 GB |
+| ASO (CSV) CMS ASO accesses | 108.3 GB |
+| **Total** | **38.0 TB** |
