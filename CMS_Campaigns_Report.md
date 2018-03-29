@@ -94,7 +94,7 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 | T2_US_MIT | 443 |
 | T2_BE_IIHE | 403 |
 | T2_US_Florida | 371 |
-#### Spark job execution time for data above: 9 minutes, 6 seconds
+#### Spark job execution time for data above: 7 minutes, 21 seconds
 ## Campaign sizes in data tiers
 ### Showing TOP 20 most significant campaign - tier pairs
 | Campaign | Tier | DBS Size (PB - PiB) | PhEDEx Size (PB - PiB) | Ratio | Size on Disk (PB - PiB) |
@@ -119,4 +119,4 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 | HIRun2010-v1 | RAW | 1.1 - 1.0 | 2.4 - 2.1 | 2.18 | 0.007 - 0.006 |
 | Run2016C-v2 | RAW | 0.6 - 0.5 | 2.8 - 2.5 | 4.56 | 0.3 - 0.3 |
 | RunIISummer15GS-MCRUN2_71_V1-v2 | GEN-SIM | 0.6 - 0.6 | 2.7 - 2.4 | 4.20 | 1.4 - 1.3 |
-#### Spark job execution time for data above: 5 minutes, 35 seconds
+#### Spark job execution time for data above: 5 minutes, 15 seconds

@@ -10,7 +10,7 @@ These are datasets that are present in PhEDEx but are either not in BDS or has D
 | /BTag/Integ_Test-LogErrorMonitor-ReRecoSkim_HG1511b_Validation_TEST_Alan_v1-v1/USER | T2_CH_CERN | 1e-09 - 1e-09 | Integ_Test-LogErrorMonitor-ReRecoSkim_HG1511b_Validation_TEST_Alan_v1-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent1019_Validation_TEST_Alan_v11-v1/DQMIO | T1_US_FNAL_Disk | 3e-09 - 3e-09 | DMWM_Test-ReDigi_3steps_Agent1019_Validation_TEST_Alan_v11-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent1021_Validation_TEST_Alan_v1-v1/MINIAODSIM | T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_Agent1021_Validation_TEST_Alan_v1-v1 |
-| /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11/MINIAODSIM | T1_US_FNAL_Disk, T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11 |
+| /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11/MINIAODSIM | T2_CH_CERN, T1_US_FNAL_Disk | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Cloud1_TEST_Alan_v2-v1/AODSIM | T2_CH_CERN | 9e-07 - 8e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Cloud1_TEST_Alan_v2-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1/AODSIM | T1_US_FNAL_Disk, T2_CH_CERN | 9e-07 - 8e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Patches_TEST_Alan_v1-v1/MINIAODSIM | T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Patches_TEST_Alan_v1-v1 |
@@ -38,7 +38,7 @@ Orphans are those datasets that are present in PhEDEx but are not present in DBS
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent1021_Validation_TEST_Alan_v1-v1/MINIAODSIM | T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_Agent1021_Validation_TEST_Alan_v1-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11/MINIAODSIM | T1_US_FNAL_Disk, T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_Agent110_Validation_TEST_Alan_v51-v11 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Cloud1_TEST_Alan_v2-v1/AODSIM | T2_CH_CERN | 9e-07 - 8e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Cloud1_TEST_Alan_v2-v1 |
-| /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1/AODSIM | T1_US_FNAL_Disk, T2_CH_CERN | 9e-07 - 8e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1 |
+| /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1/AODSIM | T2_CH_CERN, T1_US_FNAL_Disk | 9e-07 - 8e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_FNAL_TEST_Alan_v9-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Patches_TEST_Alan_v1-v1/MINIAODSIM | T2_CH_CERN | 1e-07 - 1e-07 | DMWM_Test-ReDigi_3steps_DMWM_Test_Sept2016_Patches_TEST_Alan_v1-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_HG1611_Validation_TEST_Alan_v2-v1/DQMIO | T1_US_FNAL_Disk, T2_CH_CERN | 6e-09 - 5e-09 | DMWM_Test-ReDigi_3steps_HG1611_Validation_TEST_Alan_v2-v1 |
 | /BprimeJetToBZ_M800GeV_Tune4C_13TeV-madgraph-tauola/DMWM_Test-ReDigi_3steps_HG1612_Validation_TEST_Alan_v1-v11/GEN-SIM-RAW | T2_CH_CERN, T1_US_FNAL_Disk | 7e-06 - 6e-06 | DMWM_Test-ReDigi_3steps_HG1612_Validation_TEST_Alan_v1-v11 |
@@ -50,9 +50,9 @@ Orphans are those datasets that are present in PhEDEx but are not present in DBS
 | /H1H2Jet_M80_400To800_13TeV-Calchep/DMWM_Test-MonteCarloFromGEN_January_pre4_TEST_Alan_v4-v11/GEN-SIM | T1_US_FNAL_Disk, T2_CH_CERN | 4e-05 - 3e-05 | DMWM_Test-MonteCarloFromGEN_January_pre4_TEST_Alan_v4-v11 |
 | /HIDiMuon/T0TEST_Skimmed_Take_4_BUNNIES-DtCalibHI-v1/ALCARECO | T1_US_FNAL_Buffer, T1_US_FNAL_MSS | 2e-05 - 2e-05 | T0TEST_Skimmed_Take_4_BUNNIES-DtCalibHI-v1 |
 | /JetHT/CMSSW_7_0_0_pre11-SiStripCalMinBias-GR_R_62_V3_RelVal_jet2012B_TEST_HG1403_Validation_RelVal-v4/ALCARECO | T1_US_FNAL_Buffer | 3e-06 - 2e-06 | CMSSW_7_0_0_pre11-SiStripCalMinBias-GR_R_62_V3_RelVal_jet2012B_TEST_HG1403_Validation_RelVal-v4 |
-| /JetHT/CMSSW_7_2_0-SiStripCalMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_HG1610_Validation_TEST_Alan_v5-v1/ALCARECO | T1_US_FNAL_Disk, T2_CH_CERN | 7e-09 - 6e-09 | CMSSW_7_2_0-SiStripCalMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_HG1610_Validation_TEST_Alan_v5-v1 |
+| /JetHT/CMSSW_7_2_0-SiStripCalMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_HG1610_Validation_TEST_Alan_v5-v1/ALCARECO | T2_CH_CERN, T1_US_FNAL_Disk | 7e-09 - 6e-09 | CMSSW_7_2_0-SiStripCalMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_HG1610_Validation_TEST_Alan_v5-v1 |
 | /JetHT/CMSSW_7_2_0-TkAlMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_July_Patches_TEST_Alan_v16-v1/ALCARECO | T1_US_FNAL_Disk | 6e-06 - 6e-06 | CMSSW_7_2_0-TkAlMinBias-RECODreHLT_TaskChainRunJet2012C_multiRun_July_Patches_TEST_Alan_v16-v1 |
 | /MonoHtautau_Scalar_MZp-500_MChi-1_13TeV-madgraph/RunIISummer15wmLHEGS-myTask1_TaskChain_Prod_StepChain_Validation_TEST_Alan_v1-v21/LHE | T2_CH_CERN, T1_US_FNAL_Disk | 3e-07 - 2e-07 | RunIISummer15wmLHEGS-myTask1_TaskChain_Prod_StepChain_Validation_TEST_Alan_v1-v21 |
 #### Total datasets: 9188
 #### Total PhEDEx  size: 306.9 TB
-#### Spark job execution time: 8 minutes, 9 seconds
+#### Spark job execution time: 8 minutes, 21 seconds

@@ -31,7 +31,7 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 563 | 489.6 |
 ### Plot
 ![5 most significant data-tiers](images/phedex_plots/phedex_data_tiers_T3.jpg)
-#### Spark job execution time: 1 minute, 41 seconds
+#### Spark job execution time: 6 minutes, 34 seconds
 ## DBS data. Showing TOP 5 most significant data-tiers
 | Tier | Count | Size (TB) |
 | ------- | ------ | ------ |
@@ -42,12 +42,12 @@ Results of gathering information of all data tiers in every data site. The resul
 | GEN-SIM | 57734 | 43795.1 |
 ### Plot
 ![5 most significant data-tiers](images/dbs_plots/dbs_data_tiers.jpg)
-#### Spark job execution time: 4 minutes, 2 seconds
+#### Spark job execution time: 8 minutes, 15 seconds
 ## Sizes of all datastreams
 | Stream | Size |
 | ------- | ------ |
 | AAA (JSON) user logs accessing XrootD servers | 11.7 TB |
-| HTCondor (JSON) CMS Jobs logs | 11.0 TB |
+| HTCondor (JSON) CMS Jobs logs | 11.1 TB |
 | EOS (JSON) user logs accesses CERN EOS | 5.3 TB |
 | FTS (JSON) CMS FTS logs | 4.2 TB |
 | PhEDEx (CSV) CMS data location DB snapshot | 3.3 TB |
@@ -56,4 +56,4 @@ Results of gathering information of all data tiers in every data site. The resul
 | DBS (CSV) CMS Data Bookkeeping snapshot | 303.6 GB |
 | JobMonitoring (Avro) CMS Dashboard DB snapshot | 160.0 GB |
 | ASO (CSV) CMS ASO accesses | 111.4 GB |
-| **Total** | **37.7 TB** |
+| **Total** | **37.8 TB** |
