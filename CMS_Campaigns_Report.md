@@ -119,4 +119,4 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 | HIRun2010-v1 | RAW | 1.1 - 1.0 | 2.4 - 2.1 | 2.18 | 0.007 - 0.006 |
 | Run2016C-v2 | RAW | 0.6 - 0.5 | 2.8 - 2.5 | 4.56 | 0.3 - 0.3 |
 | RunIISummer15GS-MCRUN2_71_V1-v2 | GEN-SIM | 0.6 - 0.6 | 2.7 - 2.4 | 4.20 | 1.4 - 1.3 |
-#### Spark job execution time for data above: 6 minutes, 8 seconds
+#### Spark job execution time for data above: 5 minutes, 35 seconds

@@ -46,14 +46,14 @@ Results of gathering information of all data tiers in every data site. The resul
 ## Sizes of all datastreams
 | Stream | Size |
 | ------- | ------ |
-| AAA (JSON) user logs accessing XrootD servers | 11.6 TB |
+| AAA (JSON) user logs accessing XrootD servers | 11.7 TB |
 | HTCondor (JSON) CMS Jobs logs | 11.0 TB |
 | EOS (JSON) user logs accesses CERN EOS | 5.3 TB |
-| FTS (JSON) CMS FTS logs | 4.1 TB |
+| FTS (JSON) CMS FTS logs | 4.2 TB |
 | PhEDEx (CSV) CMS data location DB snapshot | 3.3 TB |
 | WMArchive (Avro) CMS Workflows archive | 1.3 TB |
-| CMSSW (Avro) CMSSW jobs | 493.5 GB |
+| CMSSW (Avro) CMSSW jobs | 494.5 GB |
 | DBS (CSV) CMS Data Bookkeeping snapshot | 303.6 GB |
-| JobMonitoring (Avro) CMS Dashboard DB snapshot | 159.7 GB |
-| ASO (CSV) CMS ASO accesses | 110.5 GB |
-| **Total** | **37.6 TB** |
+| JobMonitoring (Avro) CMS Dashboard DB snapshot | 160.0 GB |
+| ASO (CSV) CMS ASO accesses | 111.4 GB |
+| **Total** | **37.7 TB** |
