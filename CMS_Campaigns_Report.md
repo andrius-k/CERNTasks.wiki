@@ -4,32 +4,32 @@ Results of gathering PhEDEx and DBS information aggregated by campaign
 ### Showing TOP 10 most significant campaigns by DBS size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | 8.2 - 7.2 | 3.9 - 3.5 | 2.09 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.3 - 4.7 | 2.4 - 2.2 | 2.16 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
-| Run2016B-v2 | 9.8 - 8.7 | 2.0 - 1.8 | 4.81 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.6 - 5.9 | 2.0 - 1.8 | 3.27 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
-| PARun2016C-v1 | 8.0 - 7.1 | 2.0 - 1.8 | 4.01 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
-| Run2016H-v1 | 7.1 - 6.3 | 1.6 - 1.4 | 4.43 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.6 - 1.4 | 34 |
-| Run2016G-v1 | 7.0 - 6.2 | 1.5 - 1.3 | 4.63 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 35 |
-| Run2016B-PromptReco-v2 | 2.5 - 2.2 | 1.5 - 1.3 | 1.65 | T1_US_FNAL_Disk | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.2 - 0.2 | 57 |
-| HIRun2015-v1 | 6.4 - 5.6 | 1.5 - 1.3 | 4.26 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 14 |
-| Run2016H-PromptReco-v2 | 2.9 - 2.6 | 1.3 - 1.2 | 2.22 | T1_FR_CCIN2P3_Disk | T1_DE_KIT_Disk | 0.5 - 0.4 | 0.4 - 0.4 | 54 |
+| RunIISummer15GS | 18.1 - 16.1 | 8.8 - 7.8 | 2.06 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 3.5 - 3.1 | 3.5 - 3.1 | 67 |
+| Run2017F | 18.9 - 16.7 | 5.7 - 5.1 | 3.29 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 2.5 - 2.2 | 2.5 - 2.2 | 76 |
+| RunIISummer15wmLHEGS | 10.5 - 9.4 | 5.3 - 4.7 | 2.00 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 69 |
+| Run2016B | 16.4 - 14.5 | 5.0 - 4.5 | 3.24 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 3.2 - 2.8 | 3.2 - 2.8 | 86 |
+| Run2017C | 13.6 - 12.1 | 4.9 - 4.3 | 2.79 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.9 - 1.7 | 1.9 - 1.7 | 78 |
+| PhaseIITDRSpring17DR | 9.6 - 8.5 | 4.2 - 3.7 | 2.30 | T1_DE_KIT_Buffer | T1_DE_KIT_MSS | 1.7 - 1.5 | 1.7 - 1.5 | 69 |
+| Run2017E | 11.9 - 10.5 | 4.0 - 3.6 | 2.95 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.9 - 1.7 | 1.9 - 1.7 | 76 |
+| RunIISummer16DR80Premix | 11.5 - 10.2 | 3.9 - 3.5 | 2.95 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 1.3 - 1.2 | 1.3 - 1.2 | 80 |
+| Run2016G | 12.2 - 10.9 | 3.7 - 3.3 | 3.34 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.5 - 1.3 | 1.5 - 1.3 | 83 |
+| Run2016H | 12.1 - 10.7 | 3.6 - 3.2 | 3.32 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.6 - 1.4 | 1.6 - 1.4 | 86 |
 ### Plot of 6 most significant DBS campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant DBS campaigns](images/campaign_plots/dbs_size_full_campaigns_plot.jpg)
 ### Showing TOP 10 most significant campaigns by PhEDEx size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| Run2016B-v2 | 9.8 - 8.7 | 2.0 - 1.8 | 4.81 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 29 |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | 8.2 - 7.2 | 3.9 - 3.5 | 2.09 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 1.8 - 1.6 | 1.8 - 1.6 | 65 |
-| PARun2016C-v1 | 8.0 - 7.1 | 2.0 - 1.8 | 4.01 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 2.0 - 1.8 | 2.0 - 1.8 | 9 |
-| Run2016H-v1 | 7.1 - 6.3 | 1.6 - 1.4 | 4.43 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.6 - 1.4 | 34 |
-| Run2016G-v1 | 7.0 - 6.2 | 1.5 - 1.3 | 4.63 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 35 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 6.6 - 5.9 | 2.0 - 1.8 | 3.27 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 0.8 - 0.7 | 0.8 - 0.7 | 65 |
-| HIRun2015-v1 | 6.4 - 5.6 | 1.5 - 1.3 | 4.26 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.5 - 1.3 | 1.5 - 1.3 | 14 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 5.3 - 4.7 | 2.4 - 2.2 | 2.16 | T1_US_FNAL_MSS | T1_US_FNAL_Buffer | 0.5 - 0.5 | 0.5 - 0.5 | 67 |
-| Run2016E-v2 | 4.1 - 3.6 | 0.9 - 0.8 | 4.52 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 0.9 - 0.8 | 0.9 - 0.8 | 27 |
-| Run2012D-v1 | 3.9 - 3.5 | 1.0 - 0.9 | 4.05 | T0_CH_CERN_Export | T0_CH_CERN_MSS | 1.0 - 0.9 | 1.0 - 0.9 | 30 |
+| Run2017F | 18.9 - 16.7 | 5.7 - 5.1 | 3.29 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 2.5 - 2.2 | 2.5 - 2.2 | 76 |
+| RunIISummer15GS | 18.1 - 16.1 | 8.8 - 7.8 | 2.06 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 3.5 - 3.1 | 3.5 - 3.1 | 67 |
+| Run2016B | 16.4 - 14.5 | 5.0 - 4.5 | 3.24 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 3.2 - 2.8 | 3.2 - 2.8 | 86 |
+| Run2017C | 13.6 - 12.1 | 4.9 - 4.3 | 2.79 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.9 - 1.7 | 1.9 - 1.7 | 78 |
+| PARun2016C | 13.4 - 11.9 | 2.9 - 2.6 | 4.57 | T1_US_FNAL_Buffer | T1_US_FNAL_MSS | 2.9 - 2.6 | 2.9 - 2.6 | 42 |
+| PhaseIITDRFall17DR | 12.4 - 11.0 | 3.1 - 2.7 | 4.05 | T1_US_FNAL_Disk | T0_CH_CERN_MSS | 1.6 - 1.4 | 1.4 - 1.2 | 72 |
+| Run2016G | 12.2 - 10.9 | 3.7 - 3.3 | 3.34 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.5 - 1.3 | 1.5 - 1.3 | 83 |
+| Run2016H | 12.1 - 10.7 | 3.6 - 3.2 | 3.32 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.6 - 1.4 | 1.6 - 1.4 | 86 |
+| Run2017E | 11.9 - 10.5 | 4.0 - 3.6 | 2.95 | T0_CH_CERN_MSS | T0_CH_CERN_Export | 1.9 - 1.7 | 1.9 - 1.7 | 76 |
+| RunIISummer16DR80Premix | 11.5 - 10.2 | 3.9 - 3.5 | 2.95 | T1_IT_CNAF_Buffer | T1_IT_CNAF_MSS | 1.3 - 1.2 | 1.3 - 1.2 | 80 |
 ### Plot of 6 most significant PhEDEx campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant PhEDEx campaigns](images/campaign_plots/phedex_size_full_campaigns_plot.jpg)
@@ -37,32 +37,32 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 ### Showing TOP 10 most significant campaigns by DBS size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 2.9 - 2.6 | 2.0 - 1.8 | 1.43 | T1_US_FNAL_Disk | T2_TR_METU | 0.7 - 0.7 | 0.1 - 0.1 | 49 |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | 0.4 - 0.4 | 1.8 - 1.6 | 0.22 | T1_RU_JINR_Disk | T2_CH_CERN | 0.2 - 0.2 | 0.07 - 0.06 | 49 |
-| Run2016B-PromptReco-v2 | 1.8 - 1.6 | 1.5 - 1.3 | 1.20 | T1_US_FNAL_Disk | T1_IT_CNAF_Disk | 0.5 - 0.5 | 0.2 - 0.2 | 45 |
-| HIRun2015-v1 | 0.4 - 0.4 | 1.3 - 1.2 | 0.30 | T0_CH_CERN_Disk | T2_BE_IIHE | 0.3 - 0.3 | 0.03 - 0.03 | 10 |
-| Run2016H-PromptReco-v2 | 2.2 - 2.0 | 1.3 - 1.2 | 1.71 | T1_FR_CCIN2P3_Disk | T1_DE_KIT_Disk | 0.5 - 0.4 | 0.4 - 0.4 | 40 |
-| Run2016B-v2 | 1.6 - 1.5 | 1.3 - 1.1 | 1.32 | T1_US_FNAL_Disk | T2_IN_TIFR | 0.8 - 0.7 | 0.3 - 0.2 | 15 |
-| HIRun2010-v1 | 0.007 - 0.006 | 1.1 - 0.9 | 0.01 | T2_US_MIT | T2_CH_CERN | 0.006 - 0.005 | 0.0008 - 0.0007 | 2 |
-| Run2016G-PromptReco-v1 | 1.3 - 1.1 | 1.1 - 0.9 | 1.20 | T1_IT_CNAF_Disk | T1_FR_CCIN2P3_Disk | 0.3 - 0.2 | 0.3 - 0.2 | 27 |
-| Run2016H-v1 | 1.0 - 0.9 | 1.0 - 0.9 | 1.01 | T2_CH_CERN | T1_FR_CCIN2P3_Disk | 0.5 - 0.4 | 0.2 - 0.1 | 18 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | 0.7 - 0.6 | 1.0 - 0.9 | 0.74 | T1_US_FNAL_Disk | T1_RU_JINR_Disk | 0.1 - 0.1 | 0.09 - 0.08 | 51 |
+| Run2017F | 7.6 - 6.7 | 4.6 - 4.1 | 1.64 | T1_US_FNAL_Disk | T2_CH_CERN | 1.9 - 1.6 | 1.1 - 0.9 | 60 |
+| Run2017C | 4.5 - 4.0 | 4.3 - 3.8 | 1.04 | T1_US_FNAL_Disk | T2_CH_CERN | 0.6 - 0.5 | 0.5 - 0.4 | 62 |
+| Run2017E | 4.8 - 4.2 | 3.3 - 2.9 | 1.45 | T1_IT_CNAF_Disk | T1_US_FNAL_Disk | 0.9 - 0.8 | 0.6 - 0.6 | 60 |
+| PhaseIITDRFall17DR | 6.5 - 5.8 | 3.0 - 2.7 | 2.15 | T1_US_FNAL_Disk | T2_US_MIT | 1.6 - 1.4 | 0.7 - 0.7 | 56 |
+| RunIISummer16DR80Premix | 3.8 - 3.4 | 2.9 - 2.6 | 1.32 | T1_US_FNAL_Disk | T1_RU_JINR_Disk | 0.5 - 0.5 | 0.2 - 0.2 | 64 |
+| Run2016B | 2.9 - 2.5 | 2.4 - 2.2 | 1.18 | T2_CH_CERN | T1_US_FNAL_Disk | 0.4 - 0.4 | 0.4 - 0.4 | 70 |
+| HIRun2015 | 1.6 - 1.5 | 2.4 - 2.1 | 0.70 | T2_US_Vanderbilt | T0_CH_CERN_Disk | 0.7 - 0.6 | 0.3 - 0.3 | 23 |
+| Run2016H | 2.8 - 2.4 | 2.3 - 2.1 | 1.19 | T2_CH_CERN | T1_US_FNAL_Disk | 0.5 - 0.4 | 0.4 - 0.3 | 70 |
+| Run2017G | 2.3 - 2.1 | 2.3 - 2.0 | 1.02 | T0_CH_CERN_Disk | T2_US_MIT | 2.2 - 2.0 | 0.07 - 0.06 | 21 |
+| Run2016G | 2.6 - 2.3 | 1.7 - 1.6 | 1.47 | T2_CH_CERN | T1_US_FNAL_Disk | 0.3 - 0.3 | 0.2 - 0.2 | 67 |
 ### Plot of 6 most significant DBS campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant DBS campaigns](images/campaign_plots/dbs_size_disk_only_campaigns_plot.jpg)
 ### Showing TOP 10 most significant campaigns by PhEDEx size
 | Campaign | PhEDEx Size (PB - PiB) | DBS Size (PB - PiB) | Ratio | Most Significant Site | Second Most Significant Site | Most Significant Site Size (PB - PiB) | Second Most Significant Site Size (PB - PiB) | Number of Sites |
 | ------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | 2.9 - 2.6 | 2.0 - 1.8 | 1.43 | T1_US_FNAL_Disk | T2_TR_METU | 0.7 - 0.7 | 0.1 - 0.1 | 49 |
-| Run2016H-PromptReco-v2 | 2.2 - 2.0 | 1.3 - 1.2 | 1.71 | T1_FR_CCIN2P3_Disk | T1_DE_KIT_Disk | 0.5 - 0.4 | 0.4 - 0.4 | 40 |
-| PhaseIFall16DR-FlatPU28to62HcalNZSRAW_81X_upgrade2017_realistic_v26-v1 | 1.9 - 1.7 | 0.7 - 0.6 | 2.70 | T1_IT_CNAF_Disk | T1_DE_KIT_Disk | 0.4 - 0.3 | 0.1 - 0.1 | 42 |
-| Run2016B-PromptReco-v2 | 1.8 - 1.6 | 1.5 - 1.3 | 1.20 | T1_US_FNAL_Disk | T1_IT_CNAF_Disk | 0.5 - 0.5 | 0.2 - 0.2 | 45 |
-| PARun2016C-PromptReco-v1 | 1.7 - 1.5 | 0.8 - 0.7 | 2.12 | T2_US_Vanderbilt | T2_US_MIT | 0.8 - 0.7 | 0.2 - 0.2 | 17 |
-| Run2016B-v2 | 1.6 - 1.5 | 1.3 - 1.1 | 1.32 | T1_US_FNAL_Disk | T2_IN_TIFR | 0.8 - 0.7 | 0.3 - 0.2 | 15 |
-| RunIISpring15PrePremix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v2-v2 | 1.5 - 1.4 | 0.5 - 0.4 | 3.02 | T1_US_FNAL_Disk | T2_CH_CERN | 0.5 - 0.4 | 0.5 - 0.4 | 6 |
-| RunIISummer15GS-MCRUN2_71_V1-v2 | 1.4 - 1.3 | 0.4 - 0.3 | 4.05 | T2_CH_CERN | T1_RU_JINR_Disk | 0.06 - 0.06 | 0.06 - 0.05 | 53 |
-| Run2016G-PromptReco-v1 | 1.3 - 1.1 | 1.1 - 0.9 | 1.20 | T1_IT_CNAF_Disk | T1_FR_CCIN2P3_Disk | 0.3 - 0.2 | 0.3 - 0.2 | 27 |
-| Run2016G-v1 | 1.2 - 1.0 | 0.9 - 0.8 | 1.33 | T2_CH_CERN | T1_FR_CCIN2P3_Disk | 0.3 - 0.2 | 0.2 - 0.1 | 19 |
+| Run2017F | 7.6 - 6.7 | 4.6 - 4.1 | 1.64 | T1_US_FNAL_Disk | T2_CH_CERN | 1.9 - 1.6 | 1.1 - 0.9 | 60 |
+| PhaseIITDRFall17DR | 6.5 - 5.8 | 3.0 - 2.7 | 2.15 | T1_US_FNAL_Disk | T2_US_MIT | 1.6 - 1.4 | 0.7 - 0.7 | 56 |
+| Run2017E | 4.8 - 4.2 | 3.3 - 2.9 | 1.45 | T1_IT_CNAF_Disk | T1_US_FNAL_Disk | 0.9 - 0.8 | 0.6 - 0.6 | 60 |
+| Run2017C | 4.5 - 4.0 | 4.3 - 3.8 | 1.04 | T1_US_FNAL_Disk | T2_CH_CERN | 0.6 - 0.5 | 0.5 - 0.4 | 62 |
+| RunIISummer16DR80Premix | 3.8 - 3.4 | 2.9 - 2.6 | 1.32 | T1_US_FNAL_Disk | T1_RU_JINR_Disk | 0.5 - 0.5 | 0.2 - 0.2 | 64 |
+| PARun2016C | 3.6 - 3.2 | 1.0 - 0.9 | 3.64 | T2_US_Vanderbilt | T2_CH_CERN | 0.8 - 0.7 | 0.4 - 0.4 | 38 |
+| Run2016B | 2.9 - 2.5 | 2.4 - 2.2 | 1.18 | T2_CH_CERN | T1_US_FNAL_Disk | 0.4 - 0.4 | 0.4 - 0.4 | 70 |
+| Run2016H | 2.8 - 2.4 | 2.3 - 2.1 | 1.19 | T2_CH_CERN | T1_US_FNAL_Disk | 0.5 - 0.4 | 0.4 - 0.3 | 70 |
+| Run2016G | 2.6 - 2.3 | 1.7 - 1.6 | 1.47 | T2_CH_CERN | T1_US_FNAL_Disk | 0.3 - 0.3 | 0.2 - 0.2 | 67 |
+| RunIISummer16MiniAODv2 | 2.6 - 2.3 | 0.6 - 0.5 | 4.65 | T2_DE_DESY | T1_US_FNAL_Disk | 0.2 - 0.2 | 0.2 - 0.2 | 67 |
 ### Plot of 6 most significant PhEDEx campaigns
 Each pie chart visualizes the size of campaign data in each data site that campaign is present.
 ![6 most significant PhEDEx campaigns](images/campaign_plots/phedex_size_disk_only_campaigns_plot.jpg)
@@ -70,53 +70,53 @@ Each pie chart visualizes the size of campaign data in each data site that campa
 ### Showing TOP 10 most significant sites by campaign count
 | Site | Campaign Count |
 | ------- | ------ |
-| T0_CH_CERN_Export | 12602 |
-| T0_CH_CERN_MSS | 12595 |
-| T1_US_FNAL_MSS | 11557 |
-| T1_US_FNAL_Buffer | 11413 |
-| T2_CH_CERN | 6699 |
-| T1_US_FNAL_Disk | 5499 |
-| T0_CH_CERN_Disk | 1669 |
-| T1_DE_KIT_Buffer | 1395 |
-| T1_DE_KIT_MSS | 1392 |
-| T1_IT_CNAF_Buffer | 1310 |
+| T1_US_FNAL_Buffer | 380 |
+| T1_US_FNAL_MSS | 353 |
+| T1_US_FNAL_Disk | 340 |
+| T0_CH_CERN_Export | 339 |
+| T0_CH_CERN_MSS | 338 |
+| T2_CH_CERN | 243 |
+| T1_DE_KIT_Buffer | 155 |
+| T1_FR_CCIN2P3_Buffer | 155 |
+| T1_DE_KIT_MSS | 150 |
+| T1_FR_CCIN2P3_MSS | 149 |
 ## Disk only sites
 ### Showing TOP 10 most significant sites by campaign count
 | Site | Campaign Count |
 | ------- | ------ |
-| T2_CH_CERN | 6699 |
-| T1_US_FNAL_Disk | 5499 |
-| T0_CH_CERN_Disk | 1669 |
-| T1_RU_JINR_Disk | 684 |
-| T2_DE_DESY | 551 |
-| T2_US_Nebraska | 539 |
-| T2_US_Purdue | 493 |
-| T2_US_MIT | 443 |
-| T2_BE_IIHE | 403 |
-| T2_US_Florida | 371 |
-#### Spark job execution time for data above: 7 minutes, 21 seconds
+| T1_US_FNAL_Disk | 340 |
+| T2_CH_CERN | 243 |
+| T2_US_Purdue | 125 |
+| T2_US_Nebraska | 119 |
+| T2_US_MIT | 115 |
+| T2_DE_DESY | 114 |
+| T1_FR_CCIN2P3_Disk | 113 |
+| T1_DE_KIT_Disk | 106 |
+| T2_FR_GRIF_LLR | 98 |
+| T2_US_Florida | 98 |
+#### Spark job execution time for data above: 9 minutes, 56 seconds
 ## Campaign sizes in data tiers
 ### Showing TOP 20 most significant campaign - tier pairs
 | Campaign | Tier | DBS Size (PB - PiB) | PhEDEx Size (PB - PiB) | Ratio | Size on Disk (PB - PiB) |
 | ------- | ------ | ------ | ------ | ------ | ------ |
-| RunIISummer15GS-MCRUN2_71_V1-v1 | GEN-SIM | 3.9 - 3.5 | 8.2 - 7.2 | 2.09 | 0.4 - 0.4 |
-| Run2016B-v2 | RAW | 2.0 - 1.8 | 9.8 - 8.7 | 4.81 | 1.6 - 1.5 |
-| PARun2016C-v1 | RAW | 2.0 - 1.8 | 8.0 - 7.1 | 4.01 | 0.03 - 0.03 |
-| Run2016H-v1 | RAW | 1.6 - 1.4 | 7.1 - 6.3 | 4.43 | 1.0 - 0.9 |
-| RunIISummer16DR80Premix-PUMoriond17_80X_mcRun2_asymptotic_2016_TrancheIV_v6-v1 | AODSIM | 2.0 - 1.8 | 6.6 - 5.9 | 3.27 | 2.9 - 2.6 |
-| Run2016G-v1 | RAW | 1.5 - 1.3 | 7.0 - 6.2 | 4.63 | 1.2 - 1.0 |
-| HIRun2015-v1 | RAW | 1.5 - 1.3 | 6.4 - 5.6 | 4.26 | 0.4 - 0.4 |
-| RunIISummer15wmLHEGS-MCRUN2_71_V1-v1 | GEN-SIM | 2.4 - 2.1 | 5.2 - 4.6 | 2.17 | 0.7 - 0.6 |
-| Run2016E-v2 | RAW | 0.9 - 0.8 | 4.1 - 3.6 | 4.52 | 0.6 - 0.5 |
-| Run2012D-v1 | RAW | 1.0 - 0.9 | 3.9 - 3.5 | 4.05 | 0.1 - 0.1 |
-| Run2016D-v2 | RAW | 0.8 - 0.8 | 3.7 - 3.3 | 4.35 | 0.4 - 0.3 |
-| PARun2016C-PromptReco-v1 | AOD | 0.8 - 0.7 | 3.4 - 3.0 | 4.12 | 1.7 - 1.5 |
-| Summer12_DR53X-PU_S10_START53_V7A-v1 | AODSIM | 1.1 - 1.0 | 3.0 - 2.6 | 2.71 | 0.8 - 0.7 |
-| RunIISummer15GS-MCRUN2_71_V1_ext1-v1 | GEN-SIM | 1.2 - 1.0 | 2.9 - 2.6 | 2.49 | 0.7 - 0.6 |
-| Run2015D-v1 | RAW | 0.8 - 0.7 | 3.2 - 2.9 | 4.27 | 0.5 - 0.4 |
-| RunIIFall15DR76-PU25nsData2015v1_76X_mcRun2_asymptotic_v12-v1 | AODSIM | 0.9 - 0.8 | 2.8 - 2.5 | 3.05 | 1.0 - 0.9 |
-| Run2012C-v1 | RAW | 0.7 - 0.6 | 2.8 - 2.5 | 3.97 | 0.1 - 0.1 |
-| HIRun2010-v1 | RAW | 1.1 - 1.0 | 2.4 - 2.1 | 2.18 | 0.007 - 0.006 |
-| Run2016C-v2 | RAW | 0.6 - 0.5 | 2.8 - 2.5 | 4.56 | 0.3 - 0.3 |
-| RunIISummer15GS-MCRUN2_71_V1-v2 | GEN-SIM | 0.6 - 0.6 | 2.7 - 2.4 | 4.20 | 1.4 - 1.3 |
-#### Spark job execution time for data above: 5 minutes, 15 seconds
+| RunIISummer15GS | GEN-SIM | 8.8 - 7.8 | 18.1 - 16.0 | 2.06 | 0.5 - 0.5 |
+| RunIISummer16DR80Premix | AODSIM | 3.9 - 3.5 | 11.5 - 10.2 | 2.95 | 3.8 - 3.4 |
+| RunIISummer15wmLHEGS | GEN-SIM | 5.1 - 4.5 | 10.3 - 9.1 | 2.00 | 0.02 - 0.02 |
+| PhaseIITDRFall17DR | GEN-SIM-RECO | 2.8 - 2.5 | 11.4 - 10.1 | 4.12 | 6.1 - 5.4 |
+| Run2017F | RAW | 2.3 - 2.1 | 10.2 - 9.0 | 4.34 | 2.5 - 2.2 |
+| Run2017G | RAW | 2.0 - 1.8 | 9.9 - 8.8 | 4.99 | 2.0 - 1.8 |
+| Run2016B | RAW | 2.3 - 2.0 | 9.6 - 8.5 | 4.18 | 0.4 - 0.4 |
+| Summer12_DR53X | AODSIM | 2.9 - 2.6 | 7.5 - 6.7 | 2.60 | 1.8 - 1.6 |
+| PARun2016C | RAW | 2.0 - 1.8 | 8.0 - 7.1 | 4.00 | 0.003 - 0.003 |
+| PhaseIITDRSpring17DR | GEN-SIM-RECO | 2.6 - 2.3 | 6.2 - 5.5 | 2.43 | 1.1 - 1.0 |
+| Run2017C | RAW | 1.6 - 1.4 | 7.0 - 6.2 | 4.45 | 1.2 - 1.1 |
+| Run2016H | RAW | 1.6 - 1.4 | 6.7 - 5.9 | 4.14 | 0.6 - 0.5 |
+| Run2017E | RAW | 1.6 - 1.4 | 6.5 - 5.7 | 4.10 | 1.6 - 1.4 |
+| HIRun2015 | RAW | 1.5 - 1.3 | 6.3 - 5.6 | 4.22 | 0.3 - 0.3 |
+| Run2016G | RAW | 1.5 - 1.3 | 6.1 - 5.5 | 4.05 | 0.3 - 0.2 |
+| RunIIFall15DR76 | AODSIM | 1.9 - 1.7 | 4.2 - 3.7 | 2.23 | 0.4 - 0.4 |
+| PARun2016C | AOD | 0.8 - 0.7 | 5.2 - 4.6 | 6.37 | 3.6 - 3.2 |
+| Fall11 | AODSIM | 1.7 - 1.5 | 3.4 - 3.0 | 2.03 | 0.04 - 0.03 |
+| RunIISpring16DR80 | AODSIM | 1.5 - 1.4 | 3.4 - 3.0 | 2.23 | 0.4 - 0.3 |
+| Run2012D | RAW | 1.0 - 0.9 | 3.9 - 3.4 | 3.94 | 0.02 - 0.01 |
+#### Spark job execution time for data above: 4 minutes, 34 seconds
